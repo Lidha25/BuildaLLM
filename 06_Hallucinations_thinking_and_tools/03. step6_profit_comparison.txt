@@ -32,3 +32,43 @@ Comparison
 All four responses gave the correct final profit of €930.46. Light showed the two revenue amounts separately. Extra High showed the exact discounted unit price and the fractional unit counts before rounding down. Both calculations were correct. Showing the work made it easier to check the refunds, unsold stock and rounding.
 
 The comparison used two reasoning settings of GPT-6.2 Sol. The provided results show the calculation requests as follow-ups to the final-answer requests, so the two responses at each setting should not be treated as independent trials. This one problem showed no difference in final-answer accuracy.
+
+29 November 2026 follow-up: ChatGPT with Think switched off
+
+The original Light and Extra High runs above are preserved. For the follow-up, I used two separate temporary chats in ChatGPT with the Think toggle verified off before each submission. The interface showed the Free plan and did not show a model name. The calculation reply displayed a View analysis button, so the toggle state alone does not establish that no internal reasoning occurred.
+
+Think off - Give only the final answer
+€930.46
+
+Think off - Show the calculation before answering
+Transcribed from the response, with equations converted to plain text.
+
+Calculated sales revenue and profit
+Step 1: Calculate the number of units
+Units purchased: 1,247
+Units sold: 1,247 × 83% = 1,035.01
+Rounded down: Units sold = 1,035
+Units returned: 1,035 × 7% = 72.45
+Rounded down: Units returned = 72
+Units retained by customers: 1,035 - 72 = 963
+Unsold units: 1,247 - 1,035 = 212
+
+Step 2: Calculate sales revenue
+Discounted selling price: €64.90 × (1 - 0.12) = €57.112
+Revenue from units not returned: 963 × €57.112 = €54,982.656
+Revenue from unsold units sold at €21.40: 212 × €21.40 = €4,536.80
+Total revenue: €54,982.656 + €4,536.80 = €59,519.456
+
+Step 3: Calculate total costs
+Purchase cost: 1,247 × €38.75 = €48,321.25
+Shipping cost: 1,247 × €2.85 = €3,553.95
+Fixed costs: €6,730.00
+Total costs: €48,321.25 + €3,553.95 + €6,730 = €58,605.20
+
+Step 4: Calculate final profit
+Profit = Revenue - Total costs
+= €59,519.456 - €58,605.20
+Final profit: €914.26
+
+Comparison with the original GPT-6.2 Sol Extra High results
+Think off gave the correct final answer (€930.46) with the first prompt and an incorrect result (€914.26) with the second. The second reply multiplied 963 by €57.112 incorrectly. The correct product is €54,998.856, so the error understated revenue and profit by €16.20. Extra High gave €930.46 with both prompts. The model used by the Think-off interface was unverified, and the original Extra High calculation prompt was a follow-up. This is an observed difference on one problem and does not isolate the effect of the Think setting.
